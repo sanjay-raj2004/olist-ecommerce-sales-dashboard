@@ -25,10 +25,6 @@ This project presents an interactive business intelligence dashboard developed u
 ## 📁 Repository Structure
 - Olist_Ecommerce_Sales_Dashboard.twbx  → Tableau Packaged Workbook
 - Olist_Ecommerce_Sales_Dashboard.pdf   → Exported Dashboard
-- screenshots/                          → Dashboard Preview Images
-
-## 📷 Dashboard Preview
-(Add 3–4 screenshots of your dashboard here)
 
 ## 📚 Dataset Source
 Olist Brazilian E-commerce Public Dataset – Kaggle
